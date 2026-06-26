@@ -1,6 +1,13 @@
 # LLM-MedSum
 Fine-tuning and adaptation methods applied on T5-base with the purpose of summarizing academic medical articles on Pubmed.
 
+## What I did :
+1. Improved semantic alignment by 22% (embedding similarity 0.673 → 0.820) through full fine-tuning of the 220M-parameter T5-base model on long-form medical research papers.
+2. Increased summary quality by approximately 50% (ROUGE-L F1 0.183 → 0.274) using domain-specific adaptation for medical text summarization.
+3. Achieved compute-efficient performance improvements using Semantic Knowledge Tuning with 20 virtual tokens (training <0.01% of model parameters) while keeping the backbone model frozen.
+
+----------------
+
 To run this code in Google CoLab to use GPUs, Google Drive must be mounted. Add this cell as the first cell in every notebook:
 ```
 # Change path to desired filepath.
